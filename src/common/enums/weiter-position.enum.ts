@@ -1,0 +1,6 @@
+export enum WaiterPosition {
+  WAITER = 'WAITER',
+  SENIOR_WAITER = 'SENIOR_WAITER',
+  BARTENDER = 'BARTENDER',
+  HOSTESS = 'HOSTESS',
+}
